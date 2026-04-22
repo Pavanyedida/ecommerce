@@ -37,7 +37,7 @@ const AuthUi = () => {
             <label>Username</label>
             <input
               type="text"
-              placeholder="Enter your username"
+              placeholder="emilys"
               value={username}
               onChange={(e) => setUsername(e.target.value)}
             />
@@ -47,7 +47,7 @@ const AuthUi = () => {
             <label>Password</label>
             <input
               type="password"
-              placeholder="Enter your password"
+              placeholder="emilyspass"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
             />
